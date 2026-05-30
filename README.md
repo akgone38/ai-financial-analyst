@@ -164,8 +164,40 @@ This is the main orchestrator that runs the pipeline. It initializes the documen
 Ensure your Python environment is initialized and your HuggingFace user account has been granted gated model repository access permissions to the Llama-3 family on the Hugging Face Hub.
 
 ### Execution Instructions
-1. Clone this repository structure locally.
-2. Store your target file inside the data directory: `data/financial_report.pdf`
-3. Generate and configure your local token variables in the `.env` file:
-   ```env
-   HUGGINGFACEHUB_API_TOKEN=hf_your_actual_access_token_here
+
+Follow these steps in your terminal to set up and run the AI Financial Analyst:
+
+**1. Clone the repository and navigate into it:**
+```bash
+git clone <your-repo-url>
+cd ai-financial-analyst
+```
+
+**2. Create and activate a Python virtual environment:**
+*On macOS/Linux:*
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+*On Windows:*
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**3. Install the required dependencies:**
+```bash
+pip install -r requirements.txt
+```
+
+**4. Prepare your data and environment variables:**
+*   Ensure your target PDF is located at: `data/financial_report.pdf`
+*   Create a `.env` file in the root directory and add your Hugging Face token:
+    ```env
+    HUGGINGFACEHUB_API_TOKEN=hf_your_actual_access_token_here
+    ```
+
+**5. Run the application:**
+```bash
+python app.py
+```
